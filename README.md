@@ -60,5 +60,5 @@ For maintenance staff, the machine responds to two secret phrases at the main pr
 
 3. **Run the program:**
    ```bash
-   gpython main.py
+   python main.py
 
